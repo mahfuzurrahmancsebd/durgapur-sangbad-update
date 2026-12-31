@@ -3,7 +3,7 @@
   "apkUrl": "https://raw.githubusercontent.com/mahfuzurrahmancsebd/durgapur-sangbad-update/main/app-debug.apk",
   "notes": "নিরাপত্তা ও টিম কন্ট্রোল যোগ হয়েছে",
 
-  "enabled": false,
+  "enabled": true,
   "minVersionCode": 0,
   "live": true,
   "photocard": true,
