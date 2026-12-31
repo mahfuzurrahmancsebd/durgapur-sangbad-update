@@ -1,5 +1,11 @@
 {
-  "versionCode": 11,
+  "versionCode": 12,
   "apkUrl": "https://raw.githubusercontent.com/mahfuzurrahmancsebd/durgapur-sangbad-update/main/app-debug.apk",
-  "notes": "নতুন ফিচার যোগ হয়েছে"
+  "notes": "নিরাপত্তা ও টিম কন্ট্রোল যোগ হয়েছে",
+
+  "enabled": true,
+  "minVersionCode": 0,
+  "live": true,
+  "photocard": true,
+  "message": ""
 }
