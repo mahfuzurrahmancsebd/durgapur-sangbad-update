@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
+  "versionCode": 14,
   "apkUrl": "https://raw.githubusercontent.com/mahfuzurrahmancsebd/durgapur-sangbad-update/main/Durgapur-Sangbad.apk",
-  "notes": "নতুন হোম স্ক্রিন, খবরের খসড়া ও লাইভ যাচাই",
+  "notes": "নতুন design, সব ফিচার হোমে",
 
   "enabled": true,
   "minVersionCode": 0,
