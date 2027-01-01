@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "apkUrl": "https://raw.githubusercontent.com/mahfuzurrahmancsebd/durgapur-sangbad-update/main/Durgapur-Sangbad.apk",
-  "notes": "নতুন design, সব ফিচার হোমে",
+  "notes": "নতুন premium হোম, চারটি ডিজাইন স্টুডিও",
 
   "enabled": true,
   "minVersionCode": 0,
