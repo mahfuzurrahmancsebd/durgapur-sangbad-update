@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
+  "versionCode": 21,
   "apkUrl": "https://raw.githubusercontent.com/mahfuzurrahmancsebd/durgapur-sangbad-update/main/Durgapur-Sangbad.apk",
-  "notes": "নতুন opening animation, সুন্দর বাংলা ফন্ট ও যোগাযোগ",
+  "notes": "সেভ ছাড়া শেয়ার, প্রথম কমেন্ট, সহজ খবর লেখা",
   "enabled": true,
   "minVersionCode": 0,
   "live": true,
