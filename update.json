@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "apkUrl": "https://raw.githubusercontent.com/mahfuzurrahmancsebd/durgapur-sangbad-update/main/Durgapur-Sangbad.apk",
-  "notes": "সেভ ছাড়া শেয়ার, প্রথম কমেন্ট, সহজ খবর লেখা",
+  "notes": "ছবির ক্যাপশন, স্টুডিওর নতুন চেহারা",
   "enabled": true,
   "minVersionCode": 0,
   "live": true,
